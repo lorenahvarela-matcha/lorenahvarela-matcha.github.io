@@ -1,0 +1,9 @@
+TOKI KOKO - ARCHIVOS ACTUALIZADOS
+
+1. Coloca este archivo HTML dentro de tu carpeta Imágenes (o imagenes).
+2. Debe quedar al mismo nivel que estas carpetas: bebida de temporada, mercancia, nuestros matchas, top populares y topping.
+3. Dentro de bebida de temporada conserva las subcarpetas primavera, verano, otoño e invierno.
+4. Las fotografías deben conservar exactamente los nombres indicados y la extensión .jpeg.
+
+Se actualizaron los 15 nombres de Nuestros matchas y los nombres de Apple Cinnamon Matcha Latte, batidor electrico y tapioca de azucar morena.
+El ZIP contiene el HTML y estas instrucciones; no incluye las fotografías originales que están guardadas en tu computadora.
